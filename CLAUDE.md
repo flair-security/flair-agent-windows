@@ -11,7 +11,7 @@
 **Role**: Windows capture agent — ETW network events + Npcap packet capture → `Flow` structs → flair-core  
 **OS required**: Windows 11 23H2+ / Windows Server 2022+  
 **Privilege required**: `SeSecurityPrivilege` or Administrator  
-**Licence**: BSL-1.1
+**Licence**: GPL v3 (+ internal-use exception — see LICENSE)
 
 ---
 
